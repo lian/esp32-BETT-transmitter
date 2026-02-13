@@ -1,0 +1,7 @@
+.cl*
+.pio
+_vendor
+tmp/
+
+# Local config with secrets
+src/config.h

@@ -1,0 +1,4 @@
+// Copy this file to config.h and set your BETT key
+// config.h is gitignored - your key stays private
+
+#define BETT_KEY 0x12345
